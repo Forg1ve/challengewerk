@@ -1,7 +1,7 @@
 {
   "name": "challengewerk",
   "productName": "Challengewerk",
-  "version": "1.0.0",
+  "version": "1.0.1",
   "description": "League-of-Legends-Challenge-Tracker nach Spielmodus – nur lesender Zugriff auf die lokale Client-API.",
   "main": "main.js",
   "private": true,
