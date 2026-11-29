@@ -1,0 +1,1353 @@
+{
+ "champions": [
+  {
+   "id": 1,
+   "name": "Annie",
+   "alias": "Annie"
+  },
+  {
+   "id": 22,
+   "name": "Ashe",
+   "alias": "Ashe"
+  },
+  {
+   "id": 51,
+   "name": "Caitlyn",
+   "alias": "Caitlyn"
+  },
+  {
+   "id": 64,
+   "name": "Lee Sin",
+   "alias": "Lee Sin"
+  },
+  {
+   "id": 86,
+   "name": "Garen",
+   "alias": "Garen"
+  },
+  {
+   "id": 99,
+   "name": "Lux",
+   "alias": "Lux"
+  },
+  {
+   "id": 103,
+   "name": "Ahri",
+   "alias": "Ahri"
+  },
+  {
+   "id": 157,
+   "name": "Yasuo",
+   "alias": "Yasuo"
+  },
+  {
+   "id": 236,
+   "name": "Lucian",
+   "alias": "Lucian"
+  },
+  {
+   "id": 266,
+   "name": "Aatrox",
+   "alias": "Aatrox"
+  },
+  {
+   "id": 412,
+   "name": "Thresh",
+   "alias": "Thresh"
+  },
+  {
+   "id": 555,
+   "name": "Pyke",
+   "alias": "Pyke"
+  },
+  {
+   "id": 888,
+   "name": "Renata Glasc",
+   "alias": "Renata Glasc"
+  },
+  {
+   "id": 901,
+   "name": "Smolder",
+   "alias": "Smolder"
+  },
+  {
+   "id": 902,
+   "name": "Milio",
+   "alias": "Milio"
+  },
+  {
+   "id": 910,
+   "name": "Hwei",
+   "alias": "Hwei"
+  },
+  {
+   "id": 950,
+   "name": "Naafiri",
+   "alias": "Naafiri"
+  },
+  {
+   "id": 200,
+   "name": "Bel'Veth",
+   "alias": "Bel'Veth"
+  },
+  {
+   "id": 233,
+   "name": "Briar",
+   "alias": "Briar"
+  },
+  {
+   "id": 799,
+   "name": "Ambessa",
+   "alias": "Ambessa"
+  }
+ ],
+ "summoner": {
+  "gameName": "Demo Spieler",
+  "tagLine": "EUW",
+  "level": 412
+ },
+ "summary": {
+  "level": "PLATINUM",
+  "points": 18450,
+  "title": "Rift Explorer"
+ },
+ "challenges": {
+  "100001": {
+   "id": 100001,
+   "name": "ARAM Warrior",
+   "description": "Get takedowns in ARAM",
+   "descriptionShort": "Get takedowns in ARAM",
+   "category": "VETERANCY",
+   "gameModes": [
+    "ARAM"
+   ],
+   "currentLevel": "GOLD",
+   "currentValue": 2710,
+   "currentThreshold": 1500,
+   "nextLevel": "PLATINUM",
+   "nextThreshold": 3000,
+   "thresholds": {
+    "IRON": {
+     "value": 100,
+     "rewards": []
+    },
+    "BRONZE": {
+     "value": 300,
+     "rewards": []
+    },
+    "SILVER": {
+     "value": 750,
+     "rewards": []
+    },
+    "GOLD": {
+     "value": 1500,
+     "rewards": []
+    },
+    "PLATINUM": {
+     "value": 3000,
+     "rewards": []
+    },
+    "DIAMOND": {
+     "value": 6000,
+     "rewards": []
+    },
+    "MASTER": {
+     "value": 10000,
+     "rewards": []
+    }
+   },
+   "isCapstone": false,
+   "parentName": "ARAM Authority",
+   "retireTimestamp": 0,
+   "idListType": "NONE",
+   "pointsAwarded": 0,
+   "parent": "ARAM Authority"
+  },
+  "100002": {
+   "id": 100002,
+   "name": "ARAM Legend",
+   "description": "Earn S- or higher grades in ARAM games",
+   "descriptionShort": "Earn S- or higher grades in ARAM games",
+   "category": "EXPERTISE",
+   "gameModes": [
+    "ARAM"
+   ],
+   "currentLevel": "SILVER",
+   "currentValue": 27,
+   "currentThreshold": 15,
+   "nextLevel": "GOLD",
+   "nextThreshold": 30,
+   "thresholds": {
+    "IRON": {
+     "value": 1,
+     "rewards": []
+    },
+    "BRONZE": {
+     "value": 5,
+     "rewards": []
+    },
+    "SILVER": {
+     "value": 15,
+     "rewards": []
+    },
+    "GOLD": {
+     "value": 30,
+     "rewards": []
+    },
+    "PLATINUM": {
+     "value": 60,
+     "rewards": []
+    },
+    "DIAMOND": {
+     "value": 100,
+     "rewards": []
+    },
+    "MASTER": {
+     "value": 150,
+     "rewards": []
+    }
+   },
+   "isCapstone": false,
+   "parentName": "ARAM Authority",
+   "retireTimestamp": 0,
+   "idListType": "NONE",
+   "pointsAwarded": 0,
+   "parent": "ARAM Authority"
+  },
+  "100003": {
+   "id": 100003,
+   "name": "Bad Medicine",
+   "description": "Kill enemies who recently picked up a health relic in ARAM",
+   "descriptionShort": "Kill enemies who recently picked up a health relic in ARAM",
+   "category": "IMAGINATION",
+   "gameModes": [
+    "ARAM"
+   ],
+   "currentLevel": "GOLD",
+   "currentValue": 131,
+   "currentThreshold": 80,
+   "nextLevel": "PLATINUM",
+   "nextThreshold": 150,
+   "thresholds": {
+    "IRON": {
+     "value": 5,
+     "rewards": []
+    },
+    "BRONZE": {
+     "value": 15,
+     "rewards": []
+    },
+    "SILVER": {
+     "value": 40,
+     "rewards": []
+    },
+    "GOLD": {
+     "value": 80,
+     "rewards": []
+    },
+    "PLATINUM": {
+     "value": 150,
+     "rewards": []
+    },
+    "DIAMOND": {
+     "value": 250,
+     "rewards": []
+    },
+    "MASTER": {
+     "value": 400,
+     "rewards": []
+    }
+   },
+   "isCapstone": false,
+   "parentName": "",
+   "retireTimestamp": 0,
+   "idListType": "NONE",
+   "pointsAwarded": 0
+  },
+  "100004": {
+   "id": 100004,
+   "name": "Snow Day",
+   "description": "Hit snowballs on champions in ARAM",
+   "descriptionShort": "Hit snowballs on champions in ARAM",
+   "category": "IMAGINATION",
+   "gameModes": [
+    "ARAM"
+   ],
+   "currentLevel": "GOLD",
+   "currentValue": 588,
+   "currentThreshold": 300,
+   "nextLevel": "PLATINUM",
+   "nextThreshold": 600,
+   "thresholds": {
+    "IRON": {
+     "value": 10,
+     "rewards": []
+    },
+    "BRONZE": {
+     "value": 50,
+     "rewards": []
+    },
+    "SILVER": {
+     "value": 150,
+     "rewards": []
+    },
+    "GOLD": {
+     "value": 300,
+     "rewards": []
+    },
+    "PLATINUM": {
+     "value": 600,
+     "rewards": []
+    },
+    "DIAMOND": {
+     "value": 1200,
+     "rewards": []
+    },
+    "MASTER": {
+     "value": 2000,
+     "rewards": []
+    }
+   },
+   "isCapstone": false,
+   "parentName": "",
+   "retireTimestamp": 0,
+   "idListType": "NONE",
+   "pointsAwarded": 0
+  },
+  "100005": {
+   "id": 100005,
+   "name": "Arena Champion Ocean",
+   "description": "Win Arena games with different champions",
+   "descriptionShort": "Win Arena games with different champions",
+   "category": "COLLECTION",
+   "gameModes": [
+    "CHERRY"
+   ],
+   "currentLevel": "BRONZE",
+   "currentValue": 9,
+   "currentThreshold": 5,
+   "nextLevel": "SILVER",
+   "nextThreshold": 10,
+   "thresholds": {
+    "IRON": {
+     "value": 1,
+     "rewards": []
+    },
+    "BRONZE": {
+     "value": 5,
+     "rewards": []
+    },
+    "SILVER": {
+     "value": 10,
+     "rewards": []
+    },
+    "GOLD": {
+     "value": 20,
+     "rewards": []
+    },
+    "PLATINUM": {
+     "value": 35,
+     "rewards": []
+    },
+    "DIAMOND": {
+     "value": 50,
+     "rewards": []
+    },
+    "MASTER": {
+     "value": 60,
+     "rewards": []
+    }
+   },
+   "isCapstone": false,
+   "parentName": "Arena Authority",
+   "retireTimestamp": 0,
+   "idListType": "CHAMPION",
+   "pointsAwarded": 0,
+   "parent": "Arena Authority",
+   "completedIds": [
+    1,
+    22,
+    51,
+    103,
+    157,
+    266,
+    412,
+    555,
+    888
+   ]
+  },
+  "100006": {
+   "id": 100006,
+   "name": "Adapt to All Situations",
+   "description": "Take first place in Arena games with different champions",
+   "descriptionShort": "Take first place in Arena games with different champions",
+   "category": "COLLECTION",
+   "gameModes": [
+    "CHERRY"
+   ],
+   "currentLevel": "IRON",
+   "currentValue": 4,
+   "currentThreshold": 1,
+   "nextLevel": "BRONZE",
+   "nextThreshold": 5,
+   "thresholds": {
+    "IRON": {
+     "value": 1,
+     "rewards": []
+    },
+    "BRONZE": {
+     "value": 5,
+     "rewards": []
+    },
+    "SILVER": {
+     "value": 10,
+     "rewards": []
+    },
+    "GOLD": {
+     "value": 20,
+     "rewards": []
+    },
+    "PLATINUM": {
+     "value": 30,
+     "rewards": []
+    },
+    "DIAMOND": {
+     "value": 45,
+     "rewards": []
+    },
+    "MASTER": {
+     "value": 60,
+     "rewards": []
+    }
+   },
+   "isCapstone": false,
+   "parentName": "Arena Authority",
+   "retireTimestamp": 0,
+   "idListType": "NONE",
+   "pointsAwarded": 0,
+   "parent": "Arena Authority"
+  },
+  "100007": {
+   "id": 100007,
+   "name": "Same Penguin, Different Day",
+   "description": "Place in the top 4 in Arena",
+   "descriptionShort": "Place in the top 4 in Arena",
+   "category": "VETERANCY",
+   "gameModes": [
+    "CHERRY"
+   ],
+   "currentLevel": "GOLD",
+   "currentValue": 184,
+   "currentThreshold": 100,
+   "nextLevel": "PLATINUM",
+   "nextThreshold": 200,
+   "thresholds": {
+    "IRON": {
+     "value": 5,
+     "rewards": []
+    },
+    "BRONZE": {
+     "value": 20,
+     "rewards": []
+    },
+    "SILVER": {
+     "value": 50,
+     "rewards": []
+    },
+    "GOLD": {
+     "value": 100,
+     "rewards": []
+    },
+    "PLATINUM": {
+     "value": 200,
+     "rewards": []
+    },
+    "DIAMOND": {
+     "value": 350,
+     "rewards": []
+    },
+    "MASTER": {
+     "value": 500,
+     "rewards": []
+    }
+   },
+   "isCapstone": false,
+   "parentName": "",
+   "retireTimestamp": 0,
+   "idListType": "NONE",
+   "pointsAwarded": 0
+  },
+  "100008": {
+   "id": 100008,
+   "name": "Solo Carry",
+   "description": "Deal more than 40% of your team's damage in Ranked Solo/Duo games",
+   "descriptionShort": "Deal more than 40% of your team's damage in Ranked Solo/Duo games",
+   "category": "EXPERTISE",
+   "gameModes": [
+    "CLASSIC"
+   ],
+   "currentLevel": "SILVER",
+   "currentValue": 14,
+   "currentThreshold": 8,
+   "nextLevel": "GOLD",
+   "nextThreshold": 15,
+   "thresholds": {
+    "IRON": {
+     "value": 1,
+     "rewards": []
+    },
+    "BRONZE": {
+     "value": 3,
+     "rewards": []
+    },
+    "SILVER": {
+     "value": 8,
+     "rewards": []
+    },
+    "GOLD": {
+     "value": 15,
+     "rewards": []
+    },
+    "PLATINUM": {
+     "value": 30,
+     "rewards": []
+    },
+    "DIAMOND": {
+     "value": 50,
+     "rewards": []
+    },
+    "MASTER": {
+     "value": 80,
+     "rewards": []
+    }
+   },
+   "isCapstone": false,
+   "parentName": "Summoner's Rift Specialist",
+   "retireTimestamp": 0,
+   "idListType": "NONE",
+   "pointsAwarded": 0,
+   "parent": "Summoner's Rift Specialist"
+  },
+  "100009": {
+   "id": 100009,
+   "name": "Ranked Climber",
+   "description": "Win games in Ranked Solo/Duo or Ranked Flex",
+   "descriptionShort": "Win games in Ranked Solo/Duo or Ranked Flex",
+   "category": "VETERANCY",
+   "gameModes": [
+    "CLASSIC"
+   ],
+   "currentLevel": "SILVER",
+   "currentValue": 95,
+   "currentThreshold": 50,
+   "nextLevel": "GOLD",
+   "nextThreshold": 100,
+   "thresholds": {
+    "IRON": {
+     "value": 5,
+     "rewards": []
+    },
+    "BRONZE": {
+     "value": 20,
+     "rewards": []
+    },
+    "SILVER": {
+     "value": 50,
+     "rewards": []
+    },
+    "GOLD": {
+     "value": 100,
+     "rewards": []
+    },
+    "PLATINUM": {
+     "value": 200,
+     "rewards": []
+    },
+    "DIAMOND": {
+     "value": 400,
+     "rewards": []
+    },
+    "MASTER": {
+     "value": 700,
+     "rewards": []
+    }
+   },
+   "isCapstone": false,
+   "parentName": "",
+   "retireTimestamp": 0,
+   "idListType": "NONE",
+   "pointsAwarded": 0
+  },
+  "100010": {
+   "id": 100010,
+   "name": "Flex Your Teamwork",
+   "description": "Win Ranked Flex games with a premade group of five",
+   "descriptionShort": "Win Ranked Flex games with a premade group of five",
+   "category": "TEAMWORK",
+   "gameModes": [
+    "CLASSIC"
+   ],
+   "currentLevel": "NONE",
+   "currentValue": 0,
+   "currentThreshold": 0,
+   "nextLevel": "IRON",
+   "nextThreshold": 1,
+   "thresholds": {
+    "IRON": {
+     "value": 1,
+     "rewards": []
+    },
+    "BRONZE": {
+     "value": 5,
+     "rewards": []
+    },
+    "SILVER": {
+     "value": 15,
+     "rewards": []
+    },
+    "GOLD": {
+     "value": 30,
+     "rewards": []
+    },
+    "PLATINUM": {
+     "value": 60,
+     "rewards": []
+    },
+    "DIAMOND": {
+     "value": 100,
+     "rewards": []
+    },
+    "MASTER": {
+     "value": 150,
+     "rewards": []
+    }
+   },
+   "isCapstone": false,
+   "parentName": "",
+   "retireTimestamp": 0,
+   "idListType": "NONE",
+   "pointsAwarded": 0
+  },
+  "100011": {
+   "id": 100011,
+   "name": "Lane Dominance",
+   "description": "Have 20% more gold and XP than your lane opponent at 14 minutes on Summoner's Rift",
+   "descriptionShort": "Have 20% more gold and XP than your lane opponent at 14 minutes on Summoner's Rift",
+   "category": "EXPERTISE",
+   "gameModes": [
+    "CLASSIC"
+   ],
+   "currentLevel": "GOLD",
+   "currentValue": 196,
+   "currentThreshold": 100,
+   "nextLevel": "PLATINUM",
+   "nextThreshold": 200,
+   "thresholds": {
+    "IRON": {
+     "value": 5,
+     "rewards": []
+    },
+    "BRONZE": {
+     "value": 20,
+     "rewards": []
+    },
+    "SILVER": {
+     "value": 50,
+     "rewards": []
+    },
+    "GOLD": {
+     "value": 100,
+     "rewards": []
+    },
+    "PLATINUM": {
+     "value": 200,
+     "rewards": []
+    },
+    "DIAMOND": {
+     "value": 400,
+     "rewards": []
+    },
+    "MASTER": {
+     "value": 700,
+     "rewards": []
+    }
+   },
+   "isCapstone": false,
+   "parentName": "",
+   "retireTimestamp": 0,
+   "idListType": "NONE",
+   "pointsAwarded": 0
+  },
+  "100012": {
+   "id": 100012,
+   "name": "Dragon Hoarder",
+   "description": "Secure Dragon Soul on Summoner's Rift",
+   "descriptionShort": "Secure Dragon Soul on Summoner's Rift",
+   "category": "TEAMWORK",
+   "gameModes": [
+    "CLASSIC"
+   ],
+   "currentLevel": "SILVER",
+   "currentValue": 49,
+   "currentThreshold": 25,
+   "nextLevel": "GOLD",
+   "nextThreshold": 50,
+   "thresholds": {
+    "IRON": {
+     "value": 3,
+     "rewards": []
+    },
+    "BRONZE": {
+     "value": 10,
+     "rewards": []
+    },
+    "SILVER": {
+     "value": 25,
+     "rewards": []
+    },
+    "GOLD": {
+     "value": 50,
+     "rewards": []
+    },
+    "PLATINUM": {
+     "value": 100,
+     "rewards": []
+    },
+    "DIAMOND": {
+     "value": 200,
+     "rewards": []
+    },
+    "MASTER": {
+     "value": 350,
+     "rewards": []
+    }
+   },
+   "isCapstone": false,
+   "parentName": "",
+   "retireTimestamp": 0,
+   "idListType": "NONE",
+   "pointsAwarded": 0
+  },
+  "100013": {
+   "id": 100013,
+   "name": "Bot Basher",
+   "description": "Win Co-op vs. AI games",
+   "descriptionShort": "Win Co-op vs. AI games",
+   "category": "VETERANCY",
+   "gameModes": [
+    "CLASSIC"
+   ],
+   "currentLevel": "BRONZE",
+   "currentValue": 37,
+   "currentThreshold": 15,
+   "nextLevel": "SILVER",
+   "nextThreshold": 40,
+   "thresholds": {
+    "IRON": {
+     "value": 5,
+     "rewards": []
+    },
+    "BRONZE": {
+     "value": 15,
+     "rewards": []
+    },
+    "SILVER": {
+     "value": 40,
+     "rewards": []
+    },
+    "GOLD": {
+     "value": 80,
+     "rewards": []
+    },
+    "PLATINUM": {
+     "value": 150,
+     "rewards": []
+    },
+    "DIAMOND": {
+     "value": 300,
+     "rewards": []
+    },
+    "MASTER": {
+     "value": 500,
+     "rewards": []
+    }
+   },
+   "isCapstone": false,
+   "parentName": "",
+   "retireTimestamp": 0,
+   "idListType": "NONE",
+   "pointsAwarded": 0
+  },
+  "100014": {
+   "id": 100014,
+   "name": "Robot Rumble",
+   "description": "Get takedowns in Co-op vs. AI games",
+   "descriptionShort": "Get takedowns in Co-op vs. AI games",
+   "category": "VETERANCY",
+   "gameModes": [
+    "CLASSIC"
+   ],
+   "currentLevel": "BRONZE",
+   "currentValue": 412,
+   "currentThreshold": 200,
+   "nextLevel": "SILVER",
+   "nextThreshold": 500,
+   "thresholds": {
+    "IRON": {
+     "value": 50,
+     "rewards": []
+    },
+    "BRONZE": {
+     "value": 200,
+     "rewards": []
+    },
+    "SILVER": {
+     "value": 500,
+     "rewards": []
+    },
+    "GOLD": {
+     "value": 1000,
+     "rewards": []
+    },
+    "PLATINUM": {
+     "value": 2000,
+     "rewards": []
+    },
+    "DIAMOND": {
+     "value": 4000,
+     "rewards": []
+    },
+    "MASTER": {
+     "value": 7000,
+     "rewards": []
+    }
+   },
+   "isCapstone": false,
+   "parentName": "",
+   "retireTimestamp": 0,
+   "idListType": "NONE",
+   "pointsAwarded": 0
+  },
+  "100015": {
+   "id": 100015,
+   "name": "Quick Thinker",
+   "description": "Win Swiftplay games",
+   "descriptionShort": "Win Swiftplay games",
+   "category": "VETERANCY",
+   "gameModes": [
+    "SWIFTPLAY"
+   ],
+   "currentLevel": "BRONZE",
+   "currentValue": 22,
+   "currentThreshold": 10,
+   "nextLevel": "SILVER",
+   "nextThreshold": 25,
+   "thresholds": {
+    "IRON": {
+     "value": 3,
+     "rewards": []
+    },
+    "BRONZE": {
+     "value": 10,
+     "rewards": []
+    },
+    "SILVER": {
+     "value": 25,
+     "rewards": []
+    },
+    "GOLD": {
+     "value": 50,
+     "rewards": []
+    },
+    "PLATINUM": {
+     "value": 100,
+     "rewards": []
+    },
+    "DIAMOND": {
+     "value": 200,
+     "rewards": []
+    },
+    "MASTER": {
+     "value": 350,
+     "rewards": []
+    }
+   },
+   "isCapstone": false,
+   "parentName": "",
+   "retireTimestamp": 0,
+   "idListType": "NONE",
+   "pointsAwarded": 0
+  },
+  "100016": {
+   "id": 100016,
+   "name": "Ultra Rapid",
+   "description": "Win games of URF",
+   "descriptionShort": "Win games of URF",
+   "category": "VETERANCY",
+   "gameModes": [
+    "URF"
+   ],
+   "currentLevel": "IRON",
+   "currentValue": 3,
+   "currentThreshold": 1,
+   "nextLevel": "BRONZE",
+   "nextThreshold": 5,
+   "thresholds": {
+    "IRON": {
+     "value": 1,
+     "rewards": []
+    },
+    "BRONZE": {
+     "value": 5,
+     "rewards": []
+    },
+    "SILVER": {
+     "value": 15,
+     "rewards": []
+    },
+    "GOLD": {
+     "value": 30,
+     "rewards": []
+    },
+    "PLATINUM": {
+     "value": 60,
+     "rewards": []
+    },
+    "DIAMOND": {
+     "value": 100,
+     "rewards": []
+    },
+    "MASTER": {
+     "value": 150,
+     "rewards": []
+    }
+   },
+   "isCapstone": false,
+   "parentName": "",
+   "retireTimestamp": 0,
+   "idListType": "NONE",
+   "pointsAwarded": 0
+  },
+  "100017": {
+   "id": 100017,
+   "name": "Jack of All Champs",
+   "description": "Win a game with different champions",
+   "descriptionShort": "Win a game with different champions",
+   "category": "COLLECTION",
+   "gameModes": [],
+   "currentLevel": "PLATINUM",
+   "currentValue": 141,
+   "currentThreshold": 130,
+   "nextLevel": "DIAMOND",
+   "nextThreshold": 150,
+   "thresholds": {
+    "IRON": {
+     "value": 10,
+     "rewards": []
+    },
+    "BRONZE": {
+     "value": 30,
+     "rewards": []
+    },
+    "SILVER": {
+     "value": 60,
+     "rewards": []
+    },
+    "GOLD": {
+     "value": 100,
+     "rewards": []
+    },
+    "PLATINUM": {
+     "value": 130,
+     "rewards": []
+    },
+    "DIAMOND": {
+     "value": 150,
+     "rewards": []
+    },
+    "MASTER": {
+     "value": 170,
+     "rewards": []
+    }
+   },
+   "isCapstone": false,
+   "parentName": "",
+   "retireTimestamp": 0,
+   "idListType": "CHAMPION",
+   "pointsAwarded": 0,
+   "completedIds": [
+    1,
+    22,
+    51,
+    64,
+    86,
+    99,
+    103,
+    157,
+    236,
+    266,
+    412,
+    555
+   ]
+  },
+  "100018": {
+   "id": 100018,
+   "name": "Master Yourself",
+   "description": "Earn Mastery points on different champions",
+   "descriptionShort": "Earn Mastery points on different champions",
+   "category": "COLLECTION",
+   "gameModes": [],
+   "currentLevel": "MASTER",
+   "currentValue": 172,
+   "currentThreshold": 172,
+   "nextLevel": "",
+   "nextThreshold": 0,
+   "thresholds": {
+    "IRON": {
+     "value": 10,
+     "rewards": []
+    },
+    "BRONZE": {
+     "value": 30,
+     "rewards": []
+    },
+    "SILVER": {
+     "value": 60,
+     "rewards": []
+    },
+    "GOLD": {
+     "value": 90,
+     "rewards": []
+    },
+    "PLATINUM": {
+     "value": 120,
+     "rewards": []
+    },
+    "DIAMOND": {
+     "value": 150,
+     "rewards": []
+    },
+    "MASTER": {
+     "value": 172,
+     "rewards": []
+    }
+   },
+   "isCapstone": false,
+   "parentName": "",
+   "retireTimestamp": 0,
+   "idListType": "NONE",
+   "pointsAwarded": 0
+  },
+  "100019": {
+   "id": 100019,
+   "name": "Wardrobe Expansion",
+   "description": "Collect skins",
+   "descriptionShort": "Collect skins",
+   "category": "COLLECTION",
+   "gameModes": [],
+   "currentLevel": "SILVER",
+   "currentValue": 74,
+   "currentThreshold": 60,
+   "nextLevel": "GOLD",
+   "nextThreshold": 100,
+   "thresholds": {
+    "IRON": {
+     "value": 10,
+     "rewards": []
+    },
+    "BRONZE": {
+     "value": 30,
+     "rewards": []
+    },
+    "SILVER": {
+     "value": 60,
+     "rewards": []
+    },
+    "GOLD": {
+     "value": 100,
+     "rewards": []
+    },
+    "PLATINUM": {
+     "value": 150,
+     "rewards": []
+    },
+    "DIAMOND": {
+     "value": 250,
+     "rewards": []
+    },
+    "MASTER": {
+     "value": 400,
+     "rewards": []
+    }
+   },
+   "isCapstone": false,
+   "parentName": "",
+   "retireTimestamp": 0,
+   "idListType": "NONE",
+   "pointsAwarded": 0
+  },
+  "100020": {
+   "id": 100020,
+   "name": "All Random All Champions",
+   "description": "Get an S grade with different champions in ARAM",
+   "descriptionShort": "Get an S grade with different champions in ARAM",
+   "category": "COLLECTION",
+   "gameModes": [
+    "ARAM"
+   ],
+   "currentLevel": "NONE",
+   "currentValue": 0,
+   "currentThreshold": 0,
+   "nextLevel": "IRON",
+   "nextThreshold": 5,
+   "thresholds": {
+    "IRON": {
+     "value": 5,
+     "rewards": []
+    },
+    "BRONZE": {
+     "value": 20,
+     "rewards": []
+    },
+    "SILVER": {
+     "value": 40,
+     "rewards": []
+    },
+    "GOLD": {
+     "value": 70,
+     "rewards": []
+    },
+    "PLATINUM": {
+     "value": 100,
+     "rewards": []
+    },
+    "DIAMOND": {
+     "value": 130,
+     "rewards": []
+    },
+    "MASTER": {
+     "value": 172,
+     "rewards": []
+    }
+   },
+   "isCapstone": false,
+   "parentName": "",
+   "retireTimestamp": 0,
+   "idListType": "CHAMPION",
+   "pointsAwarded": 0,
+   "availableIds": [
+    1,
+    22,
+    51,
+    64,
+    86
+   ]
+  },
+  "100021": {
+   "id": 100021,
+   "name": "Invincible",
+   "description": "Win games without dying in any mode",
+   "descriptionShort": "Win games without dying in any mode",
+   "category": "EXPERTISE",
+   "gameModes": [
+    "CLASSIC",
+    "ARAM",
+    "CHERRY",
+    "URF"
+   ],
+   "currentLevel": "BRONZE",
+   "currentValue": 6,
+   "currentThreshold": 3,
+   "nextLevel": "SILVER",
+   "nextThreshold": 8,
+   "thresholds": {
+    "IRON": {
+     "value": 1,
+     "rewards": []
+    },
+    "BRONZE": {
+     "value": 3,
+     "rewards": []
+    },
+    "SILVER": {
+     "value": 8,
+     "rewards": []
+    },
+    "GOLD": {
+     "value": 15,
+     "rewards": []
+    },
+    "PLATINUM": {
+     "value": 30,
+     "rewards": []
+    },
+    "DIAMOND": {
+     "value": 50,
+     "rewards": []
+    },
+    "MASTER": {
+     "value": 80,
+     "rewards": []
+    }
+   },
+   "isCapstone": false,
+   "parentName": "",
+   "retireTimestamp": 0,
+   "idListType": "NONE",
+   "pointsAwarded": 0
+  },
+  "100022": {
+   "id": 100022,
+   "name": "Perfectionist",
+   "description": "Get the fewest deaths per game (lower is better)",
+   "descriptionShort": "Get the fewest deaths per game (lower is better)",
+   "category": "EXPERTISE",
+   "gameModes": [
+    "CLASSIC"
+   ],
+   "currentLevel": "SILVER",
+   "currentValue": 5.4,
+   "currentThreshold": 6,
+   "nextLevel": "GOLD",
+   "nextThreshold": 5,
+   "thresholds": {
+    "IRON": {
+     "value": 8,
+     "rewards": []
+    },
+    "BRONZE": {
+     "value": 7,
+     "rewards": []
+    },
+    "SILVER": {
+     "value": 6,
+     "rewards": []
+    },
+    "GOLD": {
+     "value": 5,
+     "rewards": []
+    },
+    "PLATINUM": {
+     "value": 4,
+     "rewards": []
+    },
+    "DIAMOND": {
+     "value": 3,
+     "rewards": []
+    },
+    "MASTER": {
+     "value": 2,
+     "rewards": []
+    }
+   },
+   "isCapstone": false,
+   "parentName": "",
+   "retireTimestamp": 0,
+   "idListType": "NONE",
+   "pointsAwarded": 0,
+   "isReverseDirection": true
+  },
+  "100023": {
+   "id": 100023,
+   "name": "Old Era Legend",
+   "description": "Retired seasonal challenge",
+   "descriptionShort": "Retired seasonal challenge",
+   "category": "LEGACY",
+   "gameModes": [
+    "CLASSIC"
+   ],
+   "currentLevel": "BRONZE",
+   "currentValue": 2,
+   "currentThreshold": 2,
+   "nextLevel": "SILVER",
+   "nextThreshold": 3,
+   "thresholds": {
+    "IRON": {
+     "value": 1,
+     "rewards": []
+    },
+    "BRONZE": {
+     "value": 2,
+     "rewards": []
+    },
+    "SILVER": {
+     "value": 3,
+     "rewards": []
+    },
+    "GOLD": {
+     "value": 4,
+     "rewards": []
+    },
+    "PLATINUM": {
+     "value": 5,
+     "rewards": []
+    },
+    "DIAMOND": {
+     "value": 6,
+     "rewards": []
+    },
+    "MASTER": {
+     "value": 7,
+     "rewards": []
+    }
+   },
+   "isCapstone": false,
+   "parentName": "",
+   "retireTimestamp": 1700000000000,
+   "idListType": "NONE",
+   "pointsAwarded": 0
+  },
+  "100024": {
+   "id": 100024,
+   "name": "Kill Streak King",
+   "description": "Get pentakills on Summoner's Rift",
+   "descriptionShort": "Get pentakills on Summoner's Rift",
+   "category": "EXPERTISE",
+   "gameModes": [
+    "CLASSIC"
+   ],
+   "currentLevel": "MASTER",
+   "currentValue": 23,
+   "currentThreshold": 20,
+   "nextLevel": "GRANDMASTER",
+   "nextThreshold": 0,
+   "thresholds": {
+    "IRON": {
+     "value": 1,
+     "rewards": []
+    },
+    "BRONZE": {
+     "value": 2,
+     "rewards": []
+    },
+    "SILVER": {
+     "value": 4,
+     "rewards": []
+    },
+    "GOLD": {
+     "value": 7,
+     "rewards": []
+    },
+    "PLATINUM": {
+     "value": 10,
+     "rewards": []
+    },
+    "DIAMOND": {
+     "value": 15,
+     "rewards": []
+    },
+    "MASTER": {
+     "value": 20,
+     "rewards": []
+    }
+   },
+   "isCapstone": false,
+   "parentName": "",
+   "retireTimestamp": 0,
+   "idListType": "NONE",
+   "pointsAwarded": 0,
+   "position": 4821,
+   "percentile": 0.0004
+  }
+ }
+}

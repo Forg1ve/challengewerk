@@ -1,0 +1,38 @@
+{
+  "name": "challengewerk",
+  "productName": "Challengewerk",
+  "version": "1.0.0",
+  "description": "League-of-Legends-Challenge-Tracker nach Spielmodus – nur lesender Zugriff auf die lokale Client-API.",
+  "main": "main.js",
+  "private": true,
+  "author": "Forg1ve",
+  "scripts": {
+    "start": "electron .",
+    "demo": "set CHALLENGEWERK_DEMO=1&& electron .",
+    "check": "node --check main.js && node --check preload.js && node --check src/lcu.js && node --check src/challenges.js && node --check renderer/app.js",
+    "test": "node test/make-sample.js && node test/challenges.test.js",
+    "dist": "npx --yes electron-builder@26.18.0 --win nsis --x64"
+  },
+  "devDependencies": {
+    "electron": "39.8.10"
+  },
+  "build": {
+    "appId": "de.forg1ve.challengewerk",
+    "productName": "Challengewerk",
+    "electronVersion": "39.8.10",
+    "directories": { "output": "dist" },
+    "files": ["main.js", "preload.js", "src/**", "renderer/**", "assets/**", "test/sample.json", "package.json"],
+    "win": { "icon": "assets/icon.png", "target": "nsis" },
+    "nsis": {
+      "oneClick": false,
+      "perMachine": false,
+      "allowToChangeInstallationDirectory": true,
+      "createDesktopShortcut": true,
+      "createStartMenuShortcut": true,
+      "shortcutName": "Challengewerk",
+      "installerLanguages": ["de_DE"],
+      "language": "1031",
+      "artifactName": "Challengewerk-Setup-${version}.exe"
+    }
+  }
+}

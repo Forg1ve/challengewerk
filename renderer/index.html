@@ -1,0 +1,89 @@
+<!doctype html>
+<html lang="de">
+<head>
+<meta charset="utf-8">
+<meta http-equiv="Content-Security-Policy" content="default-src 'none'; script-src 'self'; style-src 'self' 'unsafe-inline'; img-src 'self' data: champ:; connect-src 'none'">
+<title>Challengewerk</title>
+<link rel="stylesheet" href="styles.css">
+</head>
+<body>
+<aside id="side">
+  <div class="brand"><span class="logo">◆</span> Challengewerk</div>
+  <div id="player" class="player"></div>
+  <nav id="modes"></nav>
+  <div class="side-foot">
+    <div class="safe" title="Nur lesender Zugriff auf die lokale Client-API (127.0.0.1). Kein Zugriff auf das Spiel, seinen Speicher oder Prozesse.">🛡 Nur Client-API · lesend</div>
+  </div>
+</aside>
+
+<main>
+  <header>
+    <div id="status" class="status"></div>
+    <div class="actions">
+      <button id="refresh" class="btn">↻ Aktualisieren</button>
+      <button id="openSettings" class="btn ghost">⚙</button>
+    </div>
+  </header>
+
+  <section id="closest" class="closest"></section>
+
+  <div class="toolbar">
+    <input id="search" type="search" placeholder="Challenge suchen …">
+    <div id="filters" class="seg"></div>
+    <select id="category"></select>
+    <select id="cap" title="Stufen oberhalb dieses Ziels ausblenden">
+      <option value="">Ziel: alle Stufen</option>
+      <option value="IRON">Ziel: bis Eisen</option>
+      <option value="BRONZE">Ziel: bis Bronze</option>
+      <option value="SILVER">Ziel: bis Silber</option>
+      <option value="GOLD">Ziel: bis Gold</option>
+      <option value="PLATINUM">Ziel: bis Platin</option>
+      <option value="DIAMOND">Ziel: bis Diamant</option>
+      <option value="MASTER">Ziel: bis Meister</option>
+      <option value="GRANDMASTER">Ziel: bis Großmeister</option>
+      <option value="CHALLENGER">Ziel: bis Challenger</option>
+    </select>
+    <select id="sort">
+      <option value="closest">Am nächsten dran</option>
+      <option value="remaining">Wenigste verbleibend</option>
+      <option value="step">Fortschritt in der Stufe</option>
+      <option value="level">Stufe (niedrig zuerst)</option>
+      <option value="name">Name</option>
+    </select>
+  </div>
+
+  <div id="count" class="count"></div>
+  <section id="list" class="list"></section>
+</main>
+
+<dialog id="settings">
+  <h2>Einstellungen</h2>
+  <label>League-of-Legends-Ordner
+    <div class="row"><input id="dir" placeholder="automatisch erkannt"><button id="pick" class="btn ghost">…</button></div>
+  </label>
+  <label>Automatisch aktualisieren
+    <select id="auto">
+      <option value="0">Aus (nur manuell)</option>
+      <option value="2">alle 2 Minuten</option>
+      <option value="5">alle 5 Minuten</option>
+      <option value="15">alle 15 Minuten</option>
+    </select>
+  </label>
+  <label class="check"><input type="checkbox" id="hideRetired"> Eingestellte Challenges ausblenden</label>
+  <label class="check"><input type="checkbox" id="hideCapstones"> Kategorie-Sammel-Challenges (Capstones) ausblenden</label>
+  <div class="info">
+    <b>Vanguard-Konformität</b>
+    <ul>
+      <li>Liest ausschließlich die <code>lockfile</code> des League-Clients und fragt dessen lokale API (127.0.0.1) per GET ab.</li>
+      <li>Kein Zugriff auf das Spiel, dessen Speicher, Prozesse oder Dateien – keine Injection, kein Overlay, keine Automatisierung.</li>
+      <li>Während eines laufenden Matches werden keine Daten abgefragt.</li>
+      <li>Keine Verbindung ins Internet.</li>
+    </ul>
+    <a href="#" id="rules">Riot-Richtlinien zu Drittanbieter-Apps öffnen</a>
+  </div>
+  <div class="row end"><button id="closeSettings" class="btn">Fertig</button></div>
+</dialog>
+
+<script src="app.js"></script>
+</body>
+</html>
