@@ -46,3 +46,9 @@ Hinweis: Die LCU wird von Riot geduldet, aber nicht offiziell unterstützt. Endp
 ## Test-Modus
 
 Umgebungsvariablen: `CHALLENGEWERK_DEMO=1` (Beispieldaten aus `test/sample.json`), `CHALLENGEWERK_DATA` (eigener userData-Ordner), `CHALLENGEWERK_SNAPSHOT` (Pfad für einen PNG-Screenshot, danach beendet sich die App), `CHALLENGEWERK_STEPS` (JS-Schritte, getrennt durch `;;`, `wait N`).
+
+## Lizenz & Rechtliches
+
+Der Code steht unter der [MIT-Lizenz](LICENSE).
+
+Challengewerk isn't endorsed by Riot Games and doesn't reflect the views or opinions of Riot Games or anyone officially involved in producing or managing Riot Games properties. Riot Games, and all associated properties are trademarks or registered trademarks of Riot Games, Inc.

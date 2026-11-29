@@ -6,6 +6,7 @@
   "main": "main.js",
   "private": true,
   "author": "Forg1ve",
+  "license": "MIT",
   "scripts": {
     "start": "electron .",
     "demo": "set CHALLENGEWERK_DEMO=1&& electron .",

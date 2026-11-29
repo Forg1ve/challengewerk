@@ -115,3 +115,4 @@ dialog .check input { width: auto; margin: 0; }
 .info ul { margin: 6px 0; padding-left: 18px; }
 .info a { color: var(--accent); }
 code { background: #0006; padding: 0 4px; border-radius: 4px; }
+.legal { font-size: 10.5px; color: var(--muted); margin: 10px 0 0; line-height: 1.4; }
