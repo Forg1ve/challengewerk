@@ -1,4 +1,4 @@
-﻿# Erstellt assets\icon.ico (PNG-basiert) und eine Desktop-Verknüpfung "Challengewerk".
+﻿# Erstellt assets\icon.ico (PNG-basiert) und eine Desktop-Verknüpfung "Challengewerk" auf build\Challengewerk.exe.
 $root = Split-Path -Parent $PSScriptRoot
 $png = [IO.File]::ReadAllBytes("$root\assets\icon.png")
 $ms = New-Object IO.MemoryStream
@@ -9,13 +9,16 @@ $bw.Write([UInt16]1); $bw.Write([UInt16]32); $bw.Write([UInt32]$png.Length); $bw
 $bw.Write($png); $bw.Flush()
 [IO.File]::WriteAllBytes("$root\assets\icon.ico", $ms.ToArray())
 
+# Desktop-Verknüpfung auf die native App (vorher .\build.ps1 ausführen).
+$exe = "$root\build\Challengewerk.exe"
+if (-not (Test-Path $exe)) { throw "Nicht gefunden: $exe (zuerst .\build.ps1 ausführen)" }
 $desktop = [Environment]::GetFolderPath('Desktop')
 $ws = New-Object -ComObject WScript.Shell
 $lnk = $ws.CreateShortcut("$desktop\Challengewerk.lnk")
-$lnk.TargetPath = "$root\node_modules\electron\dist\electron.exe"
-$lnk.Arguments = "`"$root`""
-$lnk.WorkingDirectory = $root
-$lnk.IconLocation = "$root\assets\icon.ico"
+$lnk.TargetPath = $exe
+$lnk.Arguments = ''
+$lnk.WorkingDirectory = "$root\build"
+$lnk.IconLocation = "$exe,0"
 $lnk.Description = 'Challengewerk – LoL-Challenge-Tracker'
 $lnk.Save()
 Write-Output "Verknüpfung erstellt: $desktop\Challengewerk.lnk"
